@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kavin Pranav JK — Video Editor & Content Strategist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo">&lt;JK/&gt;</a>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#timeline" class="nav-link">Timeline</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-sun" id="themeIcon"></i>
+      </button>
+      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#timeline" class="mobile-link">Timeline</a>
+    <a href="#services" class="mobile-link">Services</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <div class="grid-overlay"></div>
+    <div class="noise-overlay"></div>
+    <div class="glow-orb orb1"></div>
+    <div class="glow-orb orb2"></div>
+    <div class="glow-orb orb3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-left reveal-left">
+      <div class="available-badge">
+        <span class="pulse-dot"></span>
+        Available for Work
+      </div>
+      <h1 class="hero-name">Kavin<br><span class="name-outline">Pranav</span></h1>
+      <div class="hero-role">
+        <span class="role-prefix">I'm a </span>
+        <span class="typing-text" id="typingText"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-tagline">I craft high-impact videos, build engaging content,<br>and turn attention into growth.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">
+          <span>View Work</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="https://drive.google.com/drive/folders/1mkb17myZfO6gAFj0eTqtI9_rj05B07rX?usp=drive_link" target="_blank" class="btn-secondary">
+          <i class="fas fa-external-link-alt"></i>
+          <span>View Portfolio</span>
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://www.instagram.com/kavinpranav_/" target="_blank" class="social-icon" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/kavin-pranav-71b07838a" target="_blank" class="social-icon" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-right reveal-right">
+      <div class="profile-frame">
+        <div class="profile-ring"></div>
+        <div class="profile-ring ring2"></div>
+        <div class="profile-img-wrap">
+          <!--
+            PROFILE PHOTO:
+            When running locally, place your profile photo (from the Drive folder)
+            in the same folder as index.html and change the src below to the filename.
+            e.g. src="profile.jpg"
+            The onerror fallback shows the initials placeholder if the image fails.
+          -->
+          <img
+            src="hero.png"
+            alt="Kavin Pranav JK"
+            class="profile-real-img"
+            onerror="this.style.display='none'; document.querySelector('.profile-placeholder').style.display='flex';"
+          />
+          <div class="profile-placeholder">
+            <div class="profile-initials">KP</div>
+            <div class="edit-lines">
+              <div class="edit-line"></div>
+              <div class="edit-line"></div>
+              <div class="edit-line"></div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-badge fb1"><i class="fas fa-film"></i><span>300+ Edits</span></div>
+        <div class="floating-badge fb2"><i class="fas fa-chart-line"></i><span>10x Growth</span></div>
+        <div class="floating-badge fb3"><i class="fas fa-star"></i><span>5★ Clients</span></div>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-indicator">
+    <span>Scroll Down</span>
+    <div class="scroll-line"><div class="scroll-dot"></div></div>
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Who I Am</span>
+      <h2 class="section-title">About <span class="text-accent">Me</span></h2>
+      <div class="title-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text-col reveal-left">
+        <p class="about-para">I'm Kavin, a video editor and content strategist focused on creating engaging, high-retention content that drives growth. Currently pursuing Computer Science at VIT, Vellore, I combine creativity with strategy to build impactful digital presence.</p>
+        <p class="about-para">I actively work on content creation and marketing, helping brands grow through high-quality edits, storytelling, and audience-focused strategies.</p>
+        <div class="about-quick">
+          <div class="quick-item">
+            <span class="quick-label">Degree</span>
+            <span class="quick-val">B.Tech CS — VIT, Vellore (2025–2029)</span>
+          </div>
+          <div class="quick-item">
+            <span class="quick-label">Role</span>
+            <span class="quick-val">Video Editor & Content Strategist</span>
+          </div>
+          <div class="quick-item">
+            <span class="quick-label">Location</span>
+            <span class="quick-val">Vellore, Tamil Nadu, India</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-cards-col reveal-right">
+        <div class="info-card glass-card">
+          <div class="card-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <span class="card-label">Email</span>
+            <a href="mailto:jk.kavinpranav@gmail.com" class="card-val">jk.kavinpranav@gmail.com</a>
+          </div>
+        </div>
+        <div class="info-card glass-card">
+          <div class="card-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <span class="card-label">Phone</span>
+            <a href="tel:+918056844455" class="card-val">+91 80568 44455</a>
+          </div>
+        </div>
+        <div class="info-card glass-card">
+          <div class="card-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <span class="card-label">Location</span>
+            <span class="card-val">Vellore, Tamil Nadu</span>
+          </div>
+        </div>
+        <div class="expertise-card glass-card">
+          <h4><i class="fas fa-bolt"></i> Expertise</h4>
+          <div class="tag-cloud">
+            <span class="tag">Video Editing</span>
+            <span class="tag">Storytelling</span>
+            <span class="tag">Content Strategy</span>
+            <span class="tag">Colour Grading</span>
+            <span class="tag">Sound Design</span>
+          </div>
+        </div>
+        <div class="interests-card glass-card">
+          <h4><i class="fas fa-fire"></i> Interests</h4>
+          <div class="tag-cloud">
+            <span class="tag accent-tag">Content Creation</span>
+            <span class="tag accent-tag">AI Tools</span>
+            <span class="tag accent-tag">Marketing</span>
+            <span class="tag accent-tag">Personal Branding</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills section">
+  <div class="section-bg-accent"></div>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">What I Know</span>
+      <h2 class="section-title">My <span class="text-accent">Skills</span></h2>
+      <div class="title-line"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group glass-card reveal-up" data-delay="0">
+        <div class="skill-group-header">
+          <div class="skill-group-icon"><i class="fas fa-video"></i></div>
+          <h3>Video Editing</h3>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-item">
+            <div class="skill-meta"><span>DaVinci Resolve</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-bar" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Colour Grading</span><span class="skill-pct">85%</span></div>
+            <div class="skill-track"><div class="skill-bar" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Sound Design</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-bar" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Video Composition</span><span class="skill-pct">85%</span></div>
+            <div class="skill-track"><div class="skill-bar" data-width="85"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="skill-group glass-card reveal-up" data-delay="150">
+        <div class="skill-group-header">
+          <div class="skill-group-icon"><i class="fas fa-pen-nib"></i></div>
+          <h3>Content Creation</h3>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-item">
+            <div class="skill-meta"><span>Short-form Content</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-bar" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Audience Retention</span><span class="skill-pct">85%</span></div>
+            <div class="skill-track"><div class="skill-bar" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Storytelling</span><span class="skill-pct">88%</span></div>
+            <div class="skill-track"><div class="skill-bar" data-width="88"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="skill-group glass-card reveal-up" data-delay="300">
+        <div class="skill-group-header">
+          <div class="skill-group-icon"><i class="fas fa-chart-bar"></i></div>
+          <h3>Strategy</h3>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-item">
+            <div class="skill-meta"><span>Content Strategy</span><span class="skill-pct">85%</span></div>
+            <div class="skill-track"><div class="skill-bar" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Social Media Growth</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-bar" data-width="80"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS — Vertical Phone Frame Layout -->
+<section id="projects" class="projects section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">What I've Built</span>
+      <h2 class="section-title">My <span class="text-accent">Work</span></h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="works-row">
+
+      <!-- CARD 1: Fitness Brand -->
+      <div class="work-card glass-card reveal-up" data-delay="0">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <!--
+              TO ADD YOUR REAL VIDEO THUMBNAIL:
+              Replace the inner div below with:
+              <img src="fitness-thumb.jpg" alt="Fitness Brand" class="phone-thumb" />
+
+              TO ADD A VIDEO (autoplay preview):
+              <video src="fitness.mp4" poster="fitness-thumb.jpg"
+                class="phone-thumb" muted loop autoplay playsinline></video>
+
+              Thumbnails should be 9:16 ratio (portrait/vertical).
+              Save them in the same folder as index.html.
+            -->
+              <div class="phone-screen">
+                <video src="fitness_brand_growth.mp4" class="phone-thumb" muted loop playsinline></video>
+              </div>
+            
+            
+          </div>
+          <div class="phone-bar"></div>
+        </div>
+        <div class="work-info">
+          <span class="work-tag">Fitness Brand</span>
+          <h3>Fitness Brand Growth Edits</h3>
+          <p>High-retention vertical edits for a fitness brand — punchy hooks, seamless transitions, and CTAs that convert viewers into followers.</p>
+          <div class="project-stats">
+            <div class="stat"><i class="fas fa-eye"></i> 100K+ Views</div>
+            <div class="stat"><i class="fas fa-users"></i> 5K+ Gained</div>
+          </div>
+          <a href="https://www.instagram.com/kavinpranav_/" target="_blank" class="project-btn">
+            <span>View on Instagram</span> <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- CARD 2: Fast Paced Edits -->
+      <div class="work-card glass-card reveal-up" data-delay="150">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <!--
+              Replace with your fast-paced edit thumbnail/video:
+              <img src="fastpaced-thumb.jpg" alt="Fast Paced Edits" class="phone-thumb" />
+            -->
+            <div class="phone-screen">
+              <video src="Fast_paced_reel.mp4" class="phone-thumb" muted loop playsinline></video>
+            </div>
+          </div>
+          <div class="phone-bar"></div>
+        </div>
+        <div class="work-info">
+          <span class="work-tag fast-tag">Fast Paced Edits</span>
+          <h3>Fast Paced Edits</h3>
+          <p>Beat-synced, high-energy cuts with rapid-fire transitions and motion sync — built to stop the scroll and maximise rewatch value.</p>
+          <div class="project-stats">
+            <div class="stat"><i class="fas fa-bolt"></i> Beat-Synced</div>
+            <div class="stat"><i class="fas fa-fire"></i> High Energy</div>
+          </div>
+          <a href="https://www.instagram.com/kavinpranav_/" target="_blank" class="project-btn">
+            <span>View on Instagram</span> <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- CARD 3: Viral Reels -->
+      <div class="work-card glass-card reveal-up" data-delay="300">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <!--
+              Replace with your viral reels thumbnail/video:
+              <img src="viral-thumb.jpg" alt="Viral Reels" class="phone-thumb" />
+            -->
+            <div class="phone-screen">
+              <video src="Viral_reels.mp4" class="phone-thumb" muted loop playsinline></video>
+            </div>
+          </div>
+          <div class="phone-bar"></div>
+        </div>
+        <div class="work-info">
+          <span class="work-tag">Short-form</span>
+          <h3>Viral Reels Strategy</h3>
+          <p>Reels engineered for the explore page — trending audio, scroll-stopping first frames, and storytelling arcs that drive watch-through rate.</p>
+          <div class="project-stats">
+            <div class="stat"><i class="fas fa-fire"></i> 3 Viral Reels</div>
+            <div class="stat"><i class="fas fa-heart"></i> 50K+ Reach</div>
+          </div>
+          <a href="https://www.instagram.com/kavinpranav_/" target="_blank" class="project-btn">
+            <span>View on Instagram</span> <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- CARD 4: Personal Brand Buildout -->
+      <div class="work-card glass-card reveal-up" data-delay="450">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <!--
+              Replace with your brand buildout thumbnail/video:
+              <img src="brand-thumb.jpg" alt="Brand Buildout" class="phone-thumb" />
+            -->
+            <div class="phone-screen">
+              <video src="personal_brand.mp4" class="phone-thumb" muted loop playsinline></video>
+            </div>
+          </div>
+          <div class="phone-bar"></div>
+        </div>
+        <div class="work-info">
+          <span class="work-tag">Branding</span>
+          <h3>Personal Brand Buildout</h3>
+          <p>End-to-end vertical content identity — consistent visual language, content pillars, and formats that built a recognisable brand from zero.</p>
+          <div class="project-stats">
+            <div class="stat"><i class="fas fa-rocket"></i> 0 → 10K</div>
+            <div class="stat"><i class="fas fa-percent"></i> 15% Engage</div>
+          </div>
+          <a href="https://www.instagram.com/kavinpranav_/" target="_blank" class="project-btn">
+            <span>View on Instagram</span> <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+
+    </div><!-- /.works-row -->
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline" class="timeline section">
+  <div class="section-bg-accent left"></div>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">My Story</span>
+      <h2 class="section-title">Growth <span class="text-accent">Journey</span></h2>
+      <div class="title-line"></div>
+    </div>
+    <div class="timeline-track">
+      <div class="timeline-spine"></div>
+      <div class="timeline-item tl-left reveal-left">
+        <div class="tl-node"><div class="tl-dot"></div></div>
+        <div class="tl-card glass-card">
+          <div class="tl-year">2023</div>
+          <h3>Started Video Editing</h3>
+          <p>Discovered a passion for visual storytelling. Began learning DaVinci Resolve, mastering cuts, transitions, and colour theory through self-taught practice.</p>
+          <div class="tl-icon"><i class="fas fa-film"></i></div>
+        </div>
+      </div>
+      <div class="timeline-item tl-right reveal-right">
+        <div class="tl-node"><div class="tl-dot"></div></div>
+        <div class="tl-card glass-card">
+          <div class="tl-year">2024</div>
+          <h3>Real Client Content</h3>
+          <p>Stepped up to work with real brands and content creators. Delivered high-quality edits for a fitness brand, gaining experience in client workflow and content direction.</p>
+          <div class="tl-icon"><i class="fas fa-handshake"></i></div>
+        </div>
+      </div>
+      <div class="timeline-item tl-left reveal-left">
+        <div class="tl-node"><div class="tl-dot glow-node"></div></div>
+        <div class="tl-card glass-card highlight-card">
+          <div class="tl-year accent-year">2025</div>
+          <h3>Content Strategy & Growth</h3>
+          <p>Shifted focus from pure editing to full-stack content strategy — data-driven decisions, platform algorithm analysis, and building retention-first content systems.</p>
+          <div class="tl-icon"><i class="fas fa-chart-line"></i></div>
+        </div>
+      </div>
+      <div class="timeline-item tl-right reveal-right">
+        <div class="tl-node"><div class="tl-dot glow-node"></div></div>
+        <div class="tl-card glass-card highlight-card">
+          <div class="tl-year accent-year">2025 →</div>
+          <h3>Scaling Brand + Client Work</h3>
+          <p>Enrolled at VIT Vellore (B.Tech CS), scaling personal brand while onboarding new clients. Building at the intersection of tech, creativity, and marketing.</p>
+          <div class="tl-icon"><i class="fas fa-rocket"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">What I Offer</span>
+      <h2 class="section-title">What Can I Do <span class="text-accent">For You?</span></h2>
+      <div class="title-line"></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card glass-card reveal-up" data-delay="0">
+        <div class="service-icon-wrap"><div class="service-icon"><i class="fas fa-mobile-alt"></i></div></div>
+        <h3>Short-form Video Editing</h3>
+        <p>High-retention Reels crafted for maximum watch time, perfect hooks, and platform-native vertical aesthetics.</p>
+        <div class="service-tags"><span>Reels</span><span>Shorts</span><span>Vertical</span></div>
+      </div>
+      <div class="service-card glass-card reveal-up" data-delay="100">
+        <div class="service-icon-wrap"><div class="service-icon"><i class="fas fa-bolt"></i></div></div>
+        <h3>Fast Paced Edits</h3>
+        <p>Beat-synced, high-energy edits with rapid cuts and motion sync that demand attention and boost shareability.</p>
+        <div class="service-tags"><span>Beat Sync</span><span>Motion</span><span>Energy</span></div>
+      </div>
+      <div class="service-card glass-card reveal-up" data-delay="200">
+        <div class="service-icon-wrap"><div class="service-icon"><i class="fas fa-palette"></i></div></div>
+        <h3>Colour Grading</h3>
+        <p>Film-quality colour grading that transforms raw footage into a cinematic visual experience unique to your brand.</p>
+        <div class="service-tags"><span>LUTs</span><span>DaVinci</span><span>Cinematic</span></div>
+      </div>
+      <div class="service-card glass-card reveal-up" data-delay="300">
+        <div class="service-icon-wrap"><div class="service-icon"><i class="fas fa-headphones-alt"></i></div></div>
+        <h3>Sound Design</h3>
+        <p>Immersive audio layering — SFX, music selection, voiceover mixing — that makes your content feel complete.</p>
+        <div class="service-tags"><span>SFX</span><span>Mixing</span><span>Audio</span></div>
+      </div>
+      <div class="service-card glass-card reveal-up" data-delay="400">
+        <div class="service-icon-wrap"><div class="service-icon"><i class="fas fa-brain"></i></div></div>
+        <h3>Content Strategy</h3>
+        <p>Data-backed content calendars, pillar strategies, and format testing to build a sustainable, growing presence.</p>
+        <div class="service-tags"><span>Planning</span><span>Analytics</span><span>Hooks</span></div>
+      </div>
+      <div class="service-card glass-card reveal-up" data-delay="500">
+        <div class="service-icon-wrap"><div class="service-icon"><i class="fas fa-seedling"></i></div></div>
+        <h3>Social Media Growth</h3>
+        <p>Holistic growth strategy across Instagram and LinkedIn — posting cadence, pillars, and community-building tactics.</p>
+        <div class="service-tags"><span>Instagram</span><span>LinkedIn</span><span>Growth</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact section">
+  <div class="section-bg-accent right"></div>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Let's <span class="text-accent">Connect</span></h2>
+      <div class="title-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <p class="contact-intro">Ready to elevate your content? Whether you need a video edit, a growth strategy, or a full content system — I'm available and excited to work with you.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:jk.kavinpranav@gmail.com">jk.kavinpranav@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+918056844455">+91 80568 44455</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <span class="contact-label">Based in</span>
+              <span>Vellore, Tamil Nadu, India</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-socials">
+          <a href="https://www.instagram.com/kavinpranav_/" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/kavin-pranav-71b07838a" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal-right">
+        <div class="contact-form glass-card">
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Message Sent!</h3>
+            <p>Thanks! I'll get back to you within 24 hours.</p>
+          </div>
+          <div id="contactForm">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" id="formName" placeholder="e.g. Rahul Sharma" />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" id="formEmail" placeholder="your@email.com" />
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea id="formMessage" rows="5" placeholder="Tell me about your project..."></textarea>
+            </div>
+            <button class="btn-primary full-width" onclick="submitForm()">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-glow"></div>
+  <div class="container">
+    <div class="footer-content">
+      <a href="#home" class="footer-logo">&lt;JK/&gt;</a>
+      <p class="footer-tagline">Crafted with precision &amp; creativity.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/kavinpranav_/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/kavin-pranav-71b07838a" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <p class="footer-copy">&copy; 2025 Kavin Pranav JK. All rights reserved.</p>
+    </div>
+  </div>
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
